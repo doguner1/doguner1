@@ -94,7 +94,9 @@
 </table>
 
 <p align="center">
-  <i>Most commercial and client repositories are kept private — live demos &amp; detailed architecture breakdowns are available on <a href="https://dogukanguner.is-a.dev/"><b>dogukanguner.is-a.dev</b></a>.</i>
+  <a href="https://dogukanguner.is-a.dev/">
+    <img src="https://img.shields.io/badge/LIVE_DEMOS_%26_CASE_STUDIES_%E2%86%92-dogukanguner.is--a.dev-0f172a?style=for-the-badge&logo=safari&logoColor=38BDF8" height="38" alt="Live Demos and Case Studies on Portfolio" />
+  </a>
 </p>
 
 <br/>
